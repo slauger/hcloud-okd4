@@ -40,6 +40,20 @@
       "automerge": true
     },
     {
+      "description": "Non-major GitHub Actions updates and digest pins automerge once CI is green",
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch",
+        "pin",
+        "pinDigest",
+        "digest"
+      ],
+      "automerge": true
+    },
+    {
       "matchManagers": [
         "terraform"
       ],
